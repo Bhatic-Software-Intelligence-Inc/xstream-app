@@ -1,8 +1,8 @@
 {
-    "name": "stremio",
-    "displayName": "Stremio",
+    "name": "xstream",
+    "displayName": "Xstream",
     "version": "5.0.0-beta.30",
-    "author": "Smart Code OOD",
+    "author": "Bhatic Software Intelligence inc",
     "private": true,
     "license": "gpl-2.0",
     "scripts": {
